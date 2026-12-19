@@ -16,7 +16,7 @@
 SRM/S2Pの機能企画に加え、Agentic AIの要件定義、UX、権限・人による確認を組み込んだワークフロー、開発・QA・リリースに向けた部門横断の調整に取り組んでいます。仕事で見つけた課題をもとに、個人でもAI関連のプロダクトやツールを企画・開発しています。
 
 - **専門領域:** AI Product Management / Agentic AI / Enterprise SaaS / SRM・S2P / Product Operations
-- **実務の規模:** 300件以上のJira Epic、直近1年間で300件以上のConfluenceドキュメント、10種類以上のチーム共有AI Skillの作成・運用に携わりました。
+- **実務の規模:** 450件以上のJira Epic（開発・デザイン・QA連携課題250件）、650件以上のConfluenceドキュメント、10種類以上のチーム共有AI Skillの作成・運用に携わりました。
 - **希望勤務地・拠点:** 東京 · **在留資格:** 日本人の配偶者等（COE手続き中）
 
 [**職務経歴・Resume / CV・プロダクト事例を見る**](https://wonbeen.com/career/?lang=ja)
@@ -52,7 +52,7 @@ Hi, I'm Wonbeen Lee, a Global Product Manager at emro working on **Caidentia**, 
 I connect complex procurement workflows and AI capabilities with product decisions, UX, permission-aware behavior, human-review steps, and the work needed to bring features through development, QA, and release. I also build independent products to test ideas that come from day-to-day AI-assisted work.
 
 - **Focus:** AI Product Management / Agentic AI / Enterprise SaaS / Procurement / Product Operations
-- **Operating scale:** 300+ Jira epics created or managed across planning and releases, 300+ Confluence documents authored or maintained over the past year, and 10+ reusable AI Skills shared with the planning team.
+- **Operating scale:** 450+ Jira epics managed (with 250 linked engineering, design, and QA issues), 650+ Confluence documents authored, and 10+ reusable AI Skills shared with the planning team.
 - **Location:** Tokyo, Japan · **Japan work authorization:** Spouse visa / COE in progress
 
 [**Career, resume, and selected product case studies**](https://wonbeen.com/career/?lang=en)
@@ -94,7 +94,7 @@ I connect complex procurement workflows and AI capabilities with product decisio
 SRM/S2P 제품기획과 Agentic AI의 요구사항, UX, 권한·사람의 검토가 필요한 워크플로를 설계하고, 개발·QA·릴리즈까지 이어지는 협업을 담당하고 있습니다. 실무에서 발견한 문제를 바탕으로 AI 도구와 독립 제품도 직접 기획하고 구현합니다.
 
 - **전문 영역:** AI Product Management · Agentic AI · Enterprise SaaS · Product Ops
-- **업무 규모:** Jira Epic 300건 이상, 최근 1년간 Confluence 문서 300건 이상, 팀 공유 AI Skill 10종 이상을 생성·관리 또는 운영
+- **업무 규모:** Jira Epic 450건 이상(개발·디자인·QA 연계 이슈 250건), Confluence 문서 650건 이상, 팀 공유 AI Skill 10종 이상을 생성·관리 또는 운영
 - **희망 근무지·거점:** 도쿄 · **일본 재류자격:** 일본인 배우자 비자 / COE 절차 진행 중
 
 ### 대표 개인 프로젝트
