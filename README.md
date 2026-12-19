@@ -1,6 +1,6 @@
 # Wonbeen Lee (イ・ウォンビン / 이원빈) · 1beenlee
 
-[![Career](https://img.shields.io/badge/Career-Wonbeen%20Lee-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://personal-ai-ops.vercel.app/wbeen/career/)
+[![Career](https://img.shields.io/badge/Career-Wonbeen%20Lee-blue?style=for-the-badge&logo=vercel&logoColor=white)](https://wonbeen.com/career/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-wonbeenlee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wonbeenlee/recent-activity/all/)
 
 **English introduction and projects are available below: [Jump to English ↓](#english).**
@@ -17,9 +17,9 @@ SRM/S2Pの機能企画に加え、Agentic AIの要件定義、UX、権限・人�
 
 - **専門領域:** AI Product Management / Agentic AI / Enterprise SaaS / SRM・S2P / Product Operations
 - **実務の規模:** 300件以上のJira Epic、直近1年間で300件以上のConfluenceドキュメント、10種類以上のチーム共有AI Skillの作成・運用に携わりました。
-- **東京への移住:** 2027年初めを予定しています。日本の在留資格はまだ取得しておらず、COE・日本人の配偶者等の在留資格取得に向けた手続きは今後開始する予定です。
+- **希望勤務地・拠点:** 東京 · **在留資格:** 日本人の配偶者等（COE手続き中・未取得）
 
-[**職務経歴・Resume / CV・プロダクト事例を見る**](https://personal-ai-ops.vercel.app/wbeen/career/?lang=ja)
+[**職務経歴・Resume / CV・プロダクト事例を見る**](https://wonbeen.com/career/?lang=ja)
 
 ## 主な個人プロジェクト
 
@@ -27,9 +27,10 @@ SRM/S2Pの機能企画に加え、Agentic AIの要件定義、UX、権限・人�
 
 | プロジェクト | 内容 |
 | --- | --- |
-| **[Personal AI Operating Site (PAOS)](https://personal-ai-ops.vercel.app/wbeen/)** | 人とAIエージェントの両方が利用できる個人ナレッジプロダクト。多言語のキャリア情報、知識間の関係性、公開範囲の管理を設計 |
-| **[Prompt Hotbar](https://prompt-hotbar.vercel.app/)** | 日々のAI作業で使うプロンプトやツール情報を素早く探してコピーできる、キーボード中心のワークスペース |
-| **[WBDS 01](https://wbeen-design-system-01.vercel.app/)** | コンポーネント、インタラクション、デザイン原則、検証ルールを備えた独自デザインシステム |
+| **[Personal AI Operating Site (PAOS)](https://wonbeen.com/wbeen/)** | 人とAIエージェントの両方が利用できる個人ナレッジプロダクト。多言語のキャリア情報、知識間の関係性、公開範囲の管理を設計 |
+| **[Prompt Hotbar](https://prompt-hotbar.wonbeen.com/)** | 日々のAI作業で使うプロンプトやツール情報を素早く探してコピーできる、キーボード中心のワークスペース |
+| **[WBDS 01](https://wbds01.wonbeen.com/ja/)** | コンポーネント、インタラクション、デザイン原則、検証ルールを備えた独自デザインシステム |
+| **[MoaWord](https://moaword.wonbeen.com/)** | ワードゲーム（50K+ユーザー / 180Kプレイ） |
 
 *上記のWebサイトは公開していますが、ソースコードのリポジトリは非公開です。*
 
@@ -52,9 +53,9 @@ I connect complex procurement workflows and AI capabilities with product decisio
 
 - **Focus:** AI Product Management / Agentic AI / Enterprise SaaS / Procurement / Product Operations
 - **Operating scale:** 300+ Jira epics created or managed across planning and releases, 300+ Confluence documents authored or maintained over the past year, and 10+ reusable AI Skills shared with the planning team.
-- **Tokyo relocation:** Planned for early 2027. I have not yet obtained Japanese residence status; I intend to begin the COE and spouse-status process.
+- **Location:** Tokyo, Japan · **Japan work authorization:** Spouse visa / COE in progress (not yet obtained)
 
-[**Career, resume, and selected product case studies**](https://personal-ai-ops.vercel.app/wbeen/career/?lang=en)
+[**Career, resume, and selected product case studies**](https://wonbeen.com/career/?lang=en)
 
 ---
 
@@ -64,9 +65,10 @@ I connect complex procurement workflows and AI capabilities with product decisio
 
 | Product | What it shows |
 | --- | --- |
-| **[Personal AI Operating Site (PAOS)](https://personal-ai-ops.vercel.app/wbeen/)** | A curated knowledge product for both people and AI agents, with multilingual career content, typed relationships, and public-safe publishing |
-| **[Prompt Hotbar](https://prompt-hotbar.vercel.app/)** | A keyboard-first, local-first prompt and AI-tool retrieval workspace evolved through hands-on use and iteration |
-| **[WBDS 01](https://wbeen-design-system-01.vercel.app/)** | An independently built design system with documented components, interaction rules, and verification practices |
+| **[Personal AI Operating Site (PAOS)](https://wonbeen.com/wbeen/)** | A curated knowledge product for both people and AI agents, with multilingual career content, typed relationships, and public-safe publishing |
+| **[Prompt Hotbar](https://prompt-hotbar.wonbeen.com/)** | A keyboard-first, local-first prompt and AI-tool retrieval workspace evolved through hands-on use and iteration |
+| **[WBDS 01](https://wbds01.wonbeen.com/en/)** | An independently built design system with documented components, interaction rules, and verification practices |
+| **[MoaWord](https://moaword.wonbeen.com/)** | An independently built word game (50K+ users / 180K plays) |
 
 *These websites are public; their source repositories remain private.*
 
@@ -78,7 +80,7 @@ I connect complex procurement workflows and AI capabilities with product decisio
 | **[Universal Context Handoff](https://github.com/1beenlee/universal-context-handoff)** | Preserves source paths and work context when AI-assisted development moves between repositories and assistants |
 | **[Prompt Guessor](https://github.com/1beenlee/prompt-guesser)** | An experimental image-based prompt-guessing game and static-first MVP |
 
-**More about my professional work:** [PAOS Career](https://personal-ai-ops.vercel.app/wbeen/career/?lang=en) · [LinkedIn](https://www.linkedin.com/in/wonbeenlee/)
+**More about my professional work:** [PAOS Career](https://wonbeen.com/career/?lang=en) · [LinkedIn](https://www.linkedin.com/in/wonbeenlee/)
 
 > Company work and independent projects are separate. I share only public-safe descriptions of professional contributions; private implementation details and employer materials are not published here.
 
@@ -93,16 +95,17 @@ SRM/S2P 제품기획과 Agentic AI의 요구사항, UX, 권한·사람의 검토
 
 - **전문 영역:** AI Product Management · Agentic AI · Enterprise SaaS · Product Ops
 - **업무 규모:** Jira Epic 300건 이상, 최근 1년간 Confluence 문서 300건 이상, 팀 공유 AI Skill 10종 이상을 생성·관리 또는 운영
-- **일본 이주:** 2027년 초 도쿄로 이주할 예정입니다. 일본 재류자격은 아직 취득하지 않았고 COE 및 일본인 배우자 재류자격 절차를 시작할 예정입니다.
+- **희망 근무지·거점:** 도쿄 · **일본 재류자격:** 일본인 배우자 비자 / COE 절차 진행 중 (취득 전)
 
 ### 대표 개인 프로젝트
 
-- [Personal AI Operating Site](https://personal-ai-ops.vercel.app/wbeen/) — 사람과 AI가 함께 읽는 공개 지식 제품
-- [Prompt Hotbar](https://prompt-hotbar.vercel.app/) — 키보드 중심 AI 작업·참조 도구
-- [WBDS 01](https://wbeen-design-system-01.vercel.app/) — 독립 디자인 시스템
+- [Personal AI Operating Site](https://wonbeen.com/wbeen/) — 사람과 AI가 함께 읽는 공개 지식 제품
+- [Prompt Hotbar](https://prompt-hotbar.wonbeen.com/) — 키보드 중심 AI 작업·참조 도구
+- [WBDS 01](https://wbds01.wonbeen.com/) — 독립 디자인 시스템
+- [MoaWord](https://moaword.wonbeen.com/) — 독립 제작 단어 게임 (50K+ 사용자 / 180K 플레이)
 - [getslide.md](https://github.com/1beenlee/getslide-md) — 출처 기반 HTML 프레젠테이션 워크플로
 - [Universal Context Handoff](https://github.com/1beenlee/universal-context-handoff) — AI 개발환경 간 컨텍스트 인계
 
-[커리어 및 경력기술서 보기](https://personal-ai-ops.vercel.app/wbeen/career/?lang=ko) · [LinkedIn 활동 보기](https://www.linkedin.com/in/wonbeenlee/recent-activity/all/)
+[커리어 및 경력기술서 보기](https://wonbeen.com/career/?lang=ko) · [LinkedIn 활동 보기](https://www.linkedin.com/in/wonbeenlee/recent-activity/all/)
 
 </details>
