@@ -17,7 +17,7 @@ SRM/S2Pの機能企画に加え、Agentic AIの要件定義、UX、権限・人�
 
 - **専門領域:** AI Product Management / Agentic AI / Enterprise SaaS / SRM・S2P / Product Operations
 - **実務の規模:** 300件以上のJira Epic、直近1年間で300件以上のConfluenceドキュメント、10種類以上のチーム共有AI Skillの作成・運用に携わりました。
-- **希望勤務地・拠点:** 東京 · **在留資格:** 日本人の配偶者等（COE手続き中・未取得）
+- **希望勤務地・拠点:** 東京 · **在留資格:** 日本人の配偶者等（COE手続き中）
 
 [**職務経歴・Resume / CV・プロダクト事例を見る**](https://wonbeen.com/career/?lang=ja)
 
@@ -53,7 +53,7 @@ I connect complex procurement workflows and AI capabilities with product decisio
 
 - **Focus:** AI Product Management / Agentic AI / Enterprise SaaS / Procurement / Product Operations
 - **Operating scale:** 300+ Jira epics created or managed across planning and releases, 300+ Confluence documents authored or maintained over the past year, and 10+ reusable AI Skills shared with the planning team.
-- **Location:** Tokyo, Japan · **Japan work authorization:** Spouse visa / COE in progress (not yet obtained)
+- **Location:** Tokyo, Japan · **Japan work authorization:** Spouse visa / COE in progress
 
 [**Career, resume, and selected product case studies**](https://wonbeen.com/career/?lang=en)
 
@@ -95,7 +95,7 @@ SRM/S2P 제품기획과 Agentic AI의 요구사항, UX, 권한·사람의 검토
 
 - **전문 영역:** AI Product Management · Agentic AI · Enterprise SaaS · Product Ops
 - **업무 규모:** Jira Epic 300건 이상, 최근 1년간 Confluence 문서 300건 이상, 팀 공유 AI Skill 10종 이상을 생성·관리 또는 운영
-- **희망 근무지·거점:** 도쿄 · **일본 재류자격:** 일본인 배우자 비자 / COE 절차 진행 중 (취득 전)
+- **희망 근무지·거점:** 도쿄 · **일본 재류자격:** 일본인 배우자 비자 / COE 절차 진행 중
 
 ### 대표 개인 프로젝트
 
